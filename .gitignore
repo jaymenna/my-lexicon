@@ -1,0 +1,4 @@
+.DS_Store
+# Never commit a real lexicon or real samples
+/my-lexicon.md
+/samples/

@@ -1,0 +1,26 @@
+name: Bad draft
+description: The AI wrote something an insider would never write
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Use invented names, numbers and places. Never post real email."
+  - type: input
+    id: tool
+    attributes: {label: AI tool and model}
+    validations: {required: true}
+  - type: textarea
+    id: wrote
+    attributes: {label: What it wrote}
+    validations: {required: true}
+  - type: textarea
+    id: want
+    attributes: {label: What you would have written}
+    validations: {required: true}
+  - type: checkboxes
+    id: scrubbed
+    attributes:
+      label: Privacy
+      options:
+        - label: This contains no real names, policy numbers, claim details or client information.
+          required: true

@@ -1,0 +1,14 @@
+name: Suggestion
+description: A term, a banned word or a change to the prompt
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Never post real email."
+  - type: textarea
+    id: change
+    attributes: {label: What should change}
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes: {label: Why}

@@ -1,0 +1,11 @@
+Output of the prompt in Claude with 02-my-lexicon.txt. Everything is invented.
+
+--- Asked: tell agent Dana we're out on the Gulfport account, roof is 22 yrs old.
+
+Dana - we're out on Gulfport. Roof is 22 yrs old. Thx, Pat
+
+--- Asked: an email to agent Dana that her indication is ready on the Gulfport account.
+    She wants to bind Friday.
+
+Dana - indication is ready on Gulfport. It's an indication only, not bindable, so can't
+bind Friday off this. Need to know if you want me to go for a bindable quote. Thx, Pat
