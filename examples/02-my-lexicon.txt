@@ -5,18 +5,18 @@ MY LEXICON
 
 1. Openers and sign-offs
 - Openers: Skipped in 3 of 6. The others are "[Agent] -", "[Underwriter]," and "Hi
-[Insured],".
+  [Insured],".
 - Sign-offs: "Thx, Pat" (3, all agents), "Pat" (1, underwriter), "Thanks, Pat" (1,
-insured), none (1, internal).
+  insured), none (1, internal).
 
 2. Length and pacing
 - Every email is 2-3 sentences in one short paragraph, about 8 to 35 words. The insured
-email is the longest.
+  email is the longest.
 - Most sentences run 3-12 words. The longest, about 17, is to the insured.
 
 3. Punctuation
 - Spaced hyphens for breaks, seen only with agents. No em dashes, semicolons, ellipses
-or exclamation points.
+  or exclamation points.
 - Apostrophes kept in contractions.
 - Internal: lowercase starts, no final period.
 
@@ -27,7 +27,7 @@ or exclamation points.
 
 5. Signature phrases
 - Stock phrases, each seen once: "Can't do", "we're out", "any room on", "Need to know
-by", "Had to pass on this one", "Happy to look again if", "Call me if".
+  by", "Had to pass on this one", "Happy to look again if", "Call me if".
 - The one clear transition is "So" to start a sentence.
 - Words never used: six samples can't establish this.
 
@@ -46,15 +46,15 @@ by", "Had to pass on this one", "Happy to look again if", "Call me if".
 
 8. Insurance shorthand
 - NS ded, AOP ded, SOV, BOR, PPC, "currently valued loss runs", "indication",
-"bindable", "frame", "wind".
+  "bindable", "frame", "wind".
 - With the insured: none, "wind deductible" spelled out.
 
 9. Fictional sample lines
 - Agent: [Agent] - quote attached. Good til the 15th. Thx, Pat
 - Agent: Can't do agreed value without an appraisal. Send one over and I'll look again.
-Thx, Pat
+  Thx, Pat
 - Underwriter: [Underwriter], can you go to $4M on the building? Sprinklered, report
-attached. Pat
+  attached. Pat
 - Internal: who's got the signed app? need it today
 - Insured: Hi [Insured], replacement cost pays to rebuild without taking off for age.
-ACV takes off for age and wear. Call me if you want to go over it. Thanks, Pat
+  ACV takes off for age and wear. Call me if you want to go over it. Thanks, Pat
